@@ -24,3 +24,7 @@ El archivo se actualiza con exportaciones periódicas de la web. Cada artículo 
 - [Autores](CONTRIBUTORS.md)
 - [Cómo contribuir](CONTRIBUTING.md)
 - [Seguridad](SECURITY.md)
+
+## Licencia
+
+© 2024-2026 Araintel y sus autores. Contenido publicado bajo licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es): puedes copiar, adaptar y reutilizar los artículos, también con fines comerciales, siempre que cites a Araintel y al autor con un enlace al original. Texto completo en [LICENSE](LICENSE).
