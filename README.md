@@ -20,7 +20,7 @@ El archivo se actualiza con exportaciones periódicas de la web. Cada artículo 
 
 ## Más información
 
-- [Índice de artículos (más recientes primero)](INDICE.md)
+- [Índice de artículos (más recientes primero)](INDEX.md)
 - [Autores](CONTRIBUTORS.md)
 - [Cómo contribuir](CONTRIBUTING.md)
 - [Seguridad](SECURITY.md)
