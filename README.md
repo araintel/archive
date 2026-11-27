@@ -17,3 +17,9 @@ Las carpetas siguen el orden cronológico de publicación.
 ## Actualización
 
 El archivo se actualiza con exportaciones periódicas de la web. Cada artículo nuevo se añade como una carpeta más; las existentes no se modifican.
+
+## Más información
+
+- [Autores](CONTRIBUTORS.md)
+- [Cómo contribuir](CONTRIBUTING.md)
+- [Seguridad](SECURITY.md)
