@@ -1,4 +1,4 @@
-# Archivo de Araintel
+# Repositorio de artículos y noticias de Araintel
 
 Repositorio con los artículos publicados en [araintel.com](https://araintel.com) desde 2024: ciberseguridad, inteligencia, OSINT, defensa y tecnología, con foco en Aragón.
 
